@@ -11,7 +11,10 @@ public class Taking {
 
         Scanner sc=new Scanner(System.in); // creating scanner obj
         System.out.println("enter a number::");
-        int num= sc.nextInt(); // call method
+        int num= sc.nextInt();
+
+
+        // call method
         System.out.println(num);
     }
 }
